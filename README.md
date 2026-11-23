@@ -1,6 +1,6 @@
 ![Metagenomic phageome profiling banner](figures/banner.png)
 
-# Metagenomic Phageome Profiling
+# Metagenomic Phageome Analysis
 
 This repository provides documentation for a computational workflow developed to identify putative bacteriophage sequences from metagenomic data and investigate differences in their relative abundance between sample groups in independent cohorts.
 
