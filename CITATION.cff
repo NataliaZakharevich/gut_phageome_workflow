@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: >-
+  If you use or adapt this documented computational workflow,
+  please cite this repository.
+title: "Phageome Analysis"
+abstract: >-
+  Computational workflow for phage sequence identification and
+  cross-cohort differential ranking in metagenomic datasets.
+authors:
+  - given-names: "Natalia"      
+    family-names: "Zakharevich"    
+    orcid: "https://orcid.org/0000-0001-9336-2884"  
+keywords:
+  - bacteriophages
+  - phageome
+  - metagenomics
+  - viral sequence identification
+  - differential ranking
+  - cross-cohort analysis
+
+# Add these when the information is finalized:
+# repository-code: "https://github.com/YOUR_ACCOUNT/gut_phageome_workflow"
+# license: "CC-BY-NC-4.0"   # Activate after adding the license to the repository
+# version: "1.0.0"
+# date-released: "YYYY-MM-DD"
+# doi: "10.5281/zenodo.XXXXXXX"
