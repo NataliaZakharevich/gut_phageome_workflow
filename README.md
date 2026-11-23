@@ -25,3 +25,9 @@ The documentation includes software tools, parameters, filtering criteria, and m
 ## Citation
 
 Citation information will be added when the associated study is published.
+
+## License
+
+The original documentation and figures in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/), unless otherwise noted.
+
+See [LICENSE](LICENSE) for details.
