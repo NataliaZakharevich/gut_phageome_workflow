@@ -18,6 +18,14 @@ keywords:
   - differential ranking
   - cross-cohort analysis
 
+preferred-citation:
+  type: manual
+  title: "Phageome Analysis"
+  authors:
+    - given-names: "Natalia"
+      family-names: "Zakharevich"
+  year: 2026
+
 # Add these when the information is finalized:
 # repository-code: "https://github.com/YOUR_ACCOUNT/gut_phageome_workflow"
 # license: "CC-BY-NC-4.0"   # Activate after adding the license to the repository
